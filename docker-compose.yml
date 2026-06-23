@@ -1,0 +1,11 @@
+services:
+  postgres:
+    image: postgres:16
+
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: jitpam
+    
+    ports:
+      - "5432:5432"
